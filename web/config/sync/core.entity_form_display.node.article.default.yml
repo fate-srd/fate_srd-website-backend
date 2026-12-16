@@ -14,7 +14,7 @@ dependencies:
     - media_library
     - metatag
     - path
-    - text
+    - text_with_summary
   enforced:
     module:
       - recipes_magazin

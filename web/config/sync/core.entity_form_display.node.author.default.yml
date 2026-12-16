@@ -12,7 +12,7 @@ dependencies:
     - comment
     - link
     - path
-    - text
+    - text_with_summary
 id: node.author.default
 targetEntityType: node
 bundle: author

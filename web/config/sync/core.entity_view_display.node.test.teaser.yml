@@ -10,7 +10,7 @@ dependencies:
     - field.field.node.test.target_audience
     - node.type.test
   module:
-    - text
+    - text_with_summary
     - user
 id: node.test.teaser
 targetEntityType: node

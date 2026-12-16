@@ -6,7 +6,7 @@ dependencies:
     - field.storage.node.body
     - node.type.page
   module:
-    - text
+    - text_with_summary
   enforced:
     module:
       - recipes_magazin
@@ -25,4 +25,5 @@ default_value_callback: ''
 settings:
   display_summary: true
   required_summary: false
+  allowed_formats: {  }
 field_type: text_with_summary
