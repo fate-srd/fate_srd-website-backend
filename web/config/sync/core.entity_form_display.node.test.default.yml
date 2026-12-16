@@ -12,6 +12,7 @@ dependencies:
     - file
     - path
     - text
+    - text_with_summary
 id: node.test.default
 targetEntityType: node
 bundle: test

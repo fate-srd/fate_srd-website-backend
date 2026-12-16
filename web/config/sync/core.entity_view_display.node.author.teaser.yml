@@ -10,7 +10,7 @@ dependencies:
     - field.field.node.author.field_tags
     - node.type.author
   module:
-    - text
+    - text_with_summary
     - user
 id: node.author.teaser
 targetEntityType: node

@@ -9,7 +9,7 @@ dependencies:
   module:
     - comment
     - path
-    - text
+    - text_with_summary
   enforced:
     module:
       - recipes_magazin

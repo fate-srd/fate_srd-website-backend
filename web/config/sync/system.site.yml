@@ -7,7 +7,6 @@ page:
   403: /node/1905
   404: /node/1904
   front: /node/2348
-admin_compact_mode: false
 weight_select_max: 100
 default_langcode: en
 mail_notification: null
